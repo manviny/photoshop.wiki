@@ -1,0 +1,3 @@
+Pixels
+Resize, downsampling, upsampling
+Diferentes modos para cambiar tamaño imagenes, bicubic...
