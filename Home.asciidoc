@@ -1,6 +1,13 @@
+0. Yo si tu no.  
+Temario  
+ps vs gimp y otros %  
+Uso github  
 1. Abrir imagenes  
-Bridge, minibridge, camera raw ()  
-2.  
-Pixels
-Resize, downsampling, upsampling
-Diferentes modos para cambiar tamaño imagenes, bicubic...
+Bridge, minibridge, camera raw %
+
+2.  Navegacion, el salpicadero del coche.  
+
+3. El tamaño si importa  
+Pixels  
+Resize, downsampling, upsampling  
+Diferentes modos para cambiar tamaño imagenes, bicubic...  
