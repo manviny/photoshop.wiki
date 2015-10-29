@@ -1,3 +1,6 @@
+1. Abrir imagenes  
+Bridge, minibridge, camera raw ()  
+2.  
 Pixels
 Resize, downsampling, upsampling
 Diferentes modos para cambiar tamaño imagenes, bicubic...
